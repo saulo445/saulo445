@@ -14,6 +14,10 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 ## Tecnologias
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811)
+![Power Query](https://img.shields.io/badge/Power%20Query-0E7490)
+![Power Apps](https://img.shields.io/badge/Power%20Apps-742774)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155)
+![MongoDB](https://img.shields.io/badge/MongoDB-00684A?logo=mongodb&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-C43D2D?logo=databricks&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2563EB?logo=githubactions&logoColor=white)
