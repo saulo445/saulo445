@@ -9,3 +9,6 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 - **Abastece Limeira** · Análise em Python dos preços de gasolina e etanol em Limeira, com dados abertos da ANP. [Ver código](https://github.com/saulo445/abastece-limeira)
 
 [Portfólio](https://saulo445.github.io/preview/) · [LinkedIn](https://www.linkedin.com/in/saulo-patrick-a249472b7)
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1D4ED8?style=for-the-badge)](https://saulo445.github.io/preview/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saulo-patrick-a249472b7)
