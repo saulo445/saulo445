@@ -25,3 +25,7 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 ## Linguagens nos meus repositórios
 
 ![Linguagens nos repositórios do Saulo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saulo445&theme=tokyonight)
+
+## Atividade no GitHub
+
+![Atividade do Saulo no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saulo445&theme=tokyonight)
