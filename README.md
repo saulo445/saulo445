@@ -15,6 +15,6 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?logo=mongodb&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-C43D2D?logo=databricks&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2563EB?logo=githubactions&logoColor=white)
-## LAtividade e linguagens no GitHub
+## Atividade e linguagens no GitHub
 ![Linguagens nos repositórios do Saulo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saulo445&theme=tokyonight)
 ![Atividade do Saulo no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saulo445&theme=tokyonight)
