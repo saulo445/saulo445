@@ -2,6 +2,9 @@
 
 Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Python e SQL para coletar, tratar e analisar dados.
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1D4ED8?style=for-the-badge)](https://saulo445.github.io/preview/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saulo-patrick-a249472b7)
+
 ## Projetos em destaque
 
 - **Brasileirão Tracker** · Coleta automatizada de resultados da Série A e simulação das chances de título, G6 e rebaixamento. [Ver código](https://github.com/saulo445/brasileirao-tracker) · [Abrir painel](https://saulo445.github.io/brasileirao-tracker/dashboard/)
@@ -14,12 +17,3 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2563EB?logo=githubactions&logoColor=white)
-
-## Atividade no GitHub
-
-![Atividade do Saulo no GitHub](https://github-readme-stats.vercel.app/api?username=saulo445&show_icons=true&hide_rank=true&theme=tokyonight&locale=pt-br)
-
-[Portfólio](https://saulo445.github.io/preview/) · [LinkedIn](https://www.linkedin.com/in/saulo-patrick-a249472b7)
-
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1D4ED8?style=for-the-badge)](https://saulo445.github.io/preview/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saulo-patrick-a249472b7)
