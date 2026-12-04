@@ -8,6 +8,13 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 - **HealthLab Analytics** · Estudo de caso em Power BI sobre faturamento, metas e atendimentos de um laboratório, com dados simulados. [Ver projeto](https://saulo445.github.io/preview/#healthlab)
 - **Abastece Limeira** · Análise em Python dos preços de gasolina e etanol em Limeira, com dados abertos da ANP. [Ver código](https://github.com/saulo445/abastece-limeira)
 
+## Tecnologias
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2563EB?logo=githubactions&logoColor=white)
+
 [Portfólio](https://saulo445.github.io/preview/) · [LinkedIn](https://www.linkedin.com/in/saulo-patrick-a249472b7)
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1D4ED8?style=for-the-badge)](https://saulo445.github.io/preview/)
