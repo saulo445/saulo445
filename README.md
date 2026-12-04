@@ -15,6 +15,10 @@ Trabalho com análise de dados e BI. Uso Power BI para construir painéis e Pyth
 ![SQL](https://img.shields.io/badge/SQL-334155)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2563EB?logo=githubactions&logoColor=white)
 
+## Atividade no GitHub
+
+![Atividade do Saulo no GitHub](https://github-readme-stats.vercel.app/api?username=saulo445&show_icons=true&hide_rank=true&theme=tokyonight&locale=pt-br)
+
 [Portfólio](https://saulo445.github.io/preview/) · [LinkedIn](https://www.linkedin.com/in/saulo-patrick-a249472b7)
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1D4ED8?style=for-the-badge)](https://saulo445.github.io/preview/)
